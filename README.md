@@ -1,0 +1,2 @@
+# dbg_dsh_Plugin_remount_visit_folder
+远程访问你的Deepseek Harness，解决使用Frp映射Deepseek Harness后工作区无法打开问题
